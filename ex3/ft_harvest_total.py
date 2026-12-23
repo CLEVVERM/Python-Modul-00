@@ -5,6 +5,3 @@ def ft_harvest_total():
     c = int(input("Day 3 harvest: "))
     d = a + b + c
     print("Total harvest:", d)
-
-
-ft_harvest_total()

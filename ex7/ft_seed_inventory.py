@@ -7,7 +7,7 @@ def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
             print("covers ", end="")
         print(quantity, end="")
         if unit == "packets":
-            print(" packets availible", end="")
+            print(" packets available", end="")
         elif unit == "grams":
             print(" grams total", end="")
         elif unit == "area":
@@ -15,7 +15,3 @@ def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
         print()
     else:
         print("Unknown unit type")
-        print()
-
-
-ft_seed_inventory("govno", 50, "area")
